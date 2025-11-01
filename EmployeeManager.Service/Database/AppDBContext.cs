@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
+using EmployeeManager.Service.Models;
 
-namespace EmployeeManger.Service.Database
+namespace EmployeeManager.Service.Database
 {
 	public class AppDBContext : DbContext
 	{
